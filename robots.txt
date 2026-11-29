@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://baiyang2292.github.io/sitemap.xml

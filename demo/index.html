@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1.0"
+    />
+    <title>前端组件 Demo 合集 · 国潮正当</title>
+    
+    
+    
+    <meta name="author" content="baiyang" />
+    <meta name="theme-color" content="#1d1d1f" />
+
+    <!-- 社交分享兜底文案：应用加载后会按当前页面覆盖为精确值 -->
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="国潮正当" />
+    <meta property="og:title" content="国潮正当 · 个人知识库" />
+    <meta property="og:description" content="国潮正当的个人知识库，沉淀前端代码、Demo 与博客文章。" />
+    <meta name="twitter:card" content="summary" />
+
+    <link rel="preconnect" href="https://hm.baidu.com" />
+    <link rel="preconnect" href="https://www.googletagmanager.com" crossorigin />
+    <link rel="preload" as="image" href="/img/gczd.avif" />
+    <link rel="icon" href="/favicon.avif" type="image/avif" />
+
+    <script>
+      // 兼容旧版 hash 路由的书签/外链：/#/blogs -> /MyWebsite2/blogs
+      // / 由 Vite 按部署路径替换，根路径部署时为 /
+      if (window.location.hash.indexOf('#/') === 0) {
+        var base = '/'.replace(/\/$/, '')
+        window.history.replaceState(
+          null,
+          '',
+          base + window.location.hash.slice(1) + window.location.search
+        )
+      }
+    </script>
+    <script type="module" crossorigin src="/static/index-BvXFRoot.js"></script>
+    <link rel="stylesheet" crossorigin href="/static/index-Ctwb3DVh.css">
+      <meta name="description" content="CodeMirror、富文本编辑器、全景图、ECharts、jsPlumb 等前端组件的懒加载 Demo 与实现示例。">
+    <meta name="keywords" content="前端Demo,CodeMirror,Quill,全景图,ECharts,jsPlumb">
+    <meta name="robots" content="index,follow">
+    <meta name="author" content="国潮正当">
+    <link rel="canonical" href="https://baiyang2292.github.io/demo">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="国潮正当">
+    <meta property="og:locale" content="zh_CN">
+    <meta property="og:url" content="https://baiyang2292.github.io/demo">
+    <meta property="og:title" content="前端组件 Demo 合集 · 国潮正当">
+    <meta property="og:description" content="CodeMirror、富文本编辑器、全景图、ECharts、jsPlumb 等前端组件的懒加载 Demo 与实现示例。">
+    <meta property="og:image" content="https://baiyang2292.github.io/img/gczd.avif">
+    <meta name="twitter:card" content="summary">
+    <meta name="twitter:title" content="前端组件 Demo 合集 · 国潮正当">
+    <meta name="twitter:description" content="CodeMirror、富文本编辑器、全景图、ECharts、jsPlumb 等前端组件的懒加载 Demo 与实现示例。">
+    <meta name="twitter:image" content="https://baiyang2292.github.io/img/gczd.avif">
+    <link rel="alternate" hreflang="zh-CN" href="https://baiyang2292.github.io/demo">
+    <link rel="alternate" hreflang="en-US" href="https://baiyang2292.github.io/demo?locale=en-US">
+    <link rel="alternate" hreflang="x-default" href="https://baiyang2292.github.io/demo">
+    <script id="seo-jsonld" type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebSite","@id":"https://baiyang2292.github.io/#website","url":"https://baiyang2292.github.io/","name":"国潮正当","inLanguage":"zh_CN","publisher":{"@id":"https://baiyang2292.github.io/#person"}},{"@type":"Person","@id":"https://baiyang2292.github.io/#person","name":"国潮正当","url":"https://baiyang2292.github.io/"},{"@type":"WebPage","@id":"https://baiyang2292.github.io/demo#webpage","url":"https://baiyang2292.github.io/demo","name":"前端组件 Demo 合集 · 国潮正当","description":"CodeMirror、富文本编辑器、全景图、ECharts、jsPlumb 等前端组件的懒加载 Demo 与实现示例。","inLanguage":"zh-CN","isPartOf":{"@id":"https://baiyang2292.github.io/#website"}}]}</script>
+  </head>
+  <body>
+    <noscript>
+      <strong>一个好玩的网站 <br />A fun website</strong>
+    </noscript>
+    <div id="app"><div class="app-root"><div class="b" data-v-f9b0f703><header data-v-f9b0f703><nav aria-label="主导航" data-v-f9b0f703 data-v-a9ff7d22><ul class="t-m" data-v-a9ff7d22><!--[--><li data-v-a9ff7d22><a href="/home" class="" data-v-a9ff7d22>主页</a></li><li data-v-a9ff7d22><a aria-current="page" href="/demo" class="router-link-active router-link-exact-active" data-v-a9ff7d22>烂笔头</a></li><li data-v-a9ff7d22><a href="/blogs" class="" data-v-a9ff7d22>博客</a></li><!--]--><li class="lang" data-v-a9ff7d22><button type="button" lang="zh-CN" class="active lang-btn" aria-pressed="true" data-v-a9ff7d22>中文</button><button type="button" lang="en" class="lang-btn" aria-pressed="false" data-v-a9ff7d22>EN</button></li></ul></nav></header><main data-v-f9b0f703><div class="demo-page" data-v-f9b0f703 data-v-9cf23ab2><div class="demo-hero" data-v-9cf23ab2><div class="hero-mask" data-v-9cf23ab2></div><div class="demo-hero-content" data-v-9cf23ab2><h1 class="demo-title" data-v-9cf23ab2>前端组件 Demo</h1><p class="demo-sub" data-v-9cf23ab2>沉淀可复用的交互与视觉方案</p><div class="quick-actions" data-v-9cf23ab2><button class="qbtn" data-v-9cf23ab2> CodeMirror </button><button class="qbtn" data-v-9cf23ab2>全景图</button><button class="qbtn" data-v-9cf23ab2>富文本</button><button class="qbtn" data-v-9cf23ab2>展开收起</button></div><div class="chip-row" data-v-9cf23ab2><!--[--><button class="active chip" data-v-9cf23ab2>全部</button><button class="chip" data-v-9cf23ab2>编辑器</button><button class="chip" data-v-9cf23ab2>图像</button><button class="chip" data-v-9cf23ab2>可视化</button><button class="chip" data-v-9cf23ab2>交互</button><button class="chip" data-v-9cf23ab2>能力</button><button class="chip" data-v-9cf23ab2>音频</button><!--]--></div></div></div><div class="falls" data-v-9cf23ab2><!--[--><a href="/demoDetails/codeMirror" class="falls-item" data-v-9cf23ab2><img src="/static/mh_xys-CvnZFyJt.avif" loading="lazy" width="300" alt="线代码编辑器CodeMirror" data-v-9cf23ab2><h2 data-v-9cf23ab2>线代码编辑器CodeMirror</h2><p data-v-9cf23ab2>前端代码编辑器方案，高亮样式、代码格式化、自动补全等功能</p></a><a href="/demoDetails/photoSphere" class="falls-item" data-v-9cf23ab2><img src="/static/mh_jxk-BQsoNtuN.avif" loading="lazy" width="300" alt="全景图" data-v-9cf23ab2><h2 data-v-9cf23ab2>全景图</h2><p data-v-9cf23ab2>一套完整的前端全景图方案，户外室内等</p></a><a href="/demoDetails/quillEditor" class="falls-item" data-v-9cf23ab2><img src="/static/mh_yws-DqAtddK0.avif" loading="lazy" width="300" alt="富文本编辑器quillEditor" data-v-9cf23ab2><h2 data-v-9cf23ab2>富文本编辑器quillEditor</h2><p data-v-9cf23ab2>常见的富文本编辑器方案,自由度高，功能完善，推荐使用</p></a><a href="/demoDetails/packUpText" class="falls-item" data-v-9cf23ab2><img src="/static/mh_ynx-C8WUwhva.avif" loading="lazy" width="300" alt="纯css实现展开收起" data-v-9cf23ab2><h2 data-v-9cf23ab2>纯css实现展开收起</h2><p data-v-9cf23ab2>强迫症福音，找了好久的一个优雅的展开收起方案，纯css实现</p></a><a href="/demoDetails/jsPlumb" class="falls-item" data-v-9cf23ab2><img src="/static/mh_wme-CPSVVwkR.avif" loading="lazy" width="300" alt="图形连接可视化" data-v-9cf23ab2><h2 data-v-9cf23ab2>图形连接可视化</h2><p data-v-9cf23ab2>流程图，数据关系图等，应用场景较多</p></a><a href="/demoDetails/debounce" class="falls-item" data-v-9cf23ab2><img src="/static/mh_fyn-Dccqx676.avif" loading="lazy" width="300" alt="节流防抖案例" data-v-9cf23ab2><h2 data-v-9cf23ab2>节流防抖案例</h2><p data-v-9cf23ab2>常用的节流防抖函数</p></a><a href="/demoDetails/webNavigator" class="falls-item" data-v-9cf23ab2><img src="/static/mh_gjl-DAOscJ1J.avif" loading="lazy" width="300" alt="浏览器参数相关" data-v-9cf23ab2><h2 data-v-9cf23ab2>浏览器参数相关</h2><p data-v-9cf23ab2>获取浏览器的参数，主要应用在数据埋点，获取用户浏览器指纹相关。使用频率不高但需要关注</p></a><a href="/demoDetails/audioRecorder" class="falls-item" data-v-9cf23ab2><img src="/static/mh_hmr-1kfZRFNr.avif" loading="lazy" width="300" alt="audioRecorder" data-v-9cf23ab2><h2 data-v-9cf23ab2>audioRecorder</h2><p data-v-9cf23ab2>音频录音组件文档相对齐全</p></a><!--]--></div></div></main><footer data-v-f9b0f703><p data-v-f9b0f703>联系我</p><a target="_blank" rel="noopener noreferrer" aria-label="我的邮箱" href="https://mail.qq.com/cgi-bin/qm_share?t=qm_mailme&amp;email=9ZeUnIyUm5LHx8zHtYSE25aamA" style="text-decoration:none;" data-v-f9b0f703>我的邮箱</a><p data-v-f9b0f703>目前还在打磨，欢迎一起交流</p></footer></div></div></div>
+
+    <script>
+      var _hmt = _hmt || []
+      ;(function () {
+        var hm = document.createElement('script')
+        hm.src = 'https://hm.baidu.com/hm.js?e6d175b20e513df75e1fa466b34ef656'
+        var s = document.getElementsByTagName('script')[0]
+        s.parentNode.insertBefore(hm, s)
+      })()
+    </script>
+    <script
+      async
+      src="https://www.googletagmanager.com/gtag/js?id=G-TE5EYP03QP"
+    ></script>
+    <script>
+      window.dataLayer = window.dataLayer || []
+      function gtag() {
+        dataLayer.push(arguments)
+      }
+      gtag('js', new Date())
+      gtag('config', 'G-TE5EYP03QP')
+    </script>
+
+  </body>
+</html>
+

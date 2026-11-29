@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1.0"
+    />
+    <title>国潮正当 · 个人知识库</title>
+    <meta name="description" content="国潮正当的个人知识库，沉淀前端代码、Demo 与博客文章。" />
+    <meta name="keywords" content="国潮正当,前端,个人博客,代码,Demo" />
+    <meta name="robots" content="index,follow" />
+    <meta name="author" content="baiyang" />
+    <meta name="theme-color" content="#1d1d1f" />
+
+    <!-- 社交分享兜底文案：应用加载后会按当前页面覆盖为精确值 -->
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="国潮正当" />
+    <meta property="og:title" content="国潮正当 · 个人知识库" />
+    <meta property="og:description" content="国潮正当的个人知识库，沉淀前端代码、Demo 与博客文章。" />
+    <meta name="twitter:card" content="summary" />
+
+    <link rel="preconnect" href="https://hm.baidu.com" />
+    <link rel="preconnect" href="https://www.googletagmanager.com" crossorigin />
+    <link rel="preload" as="image" href="/img/gczd.avif" />
+    <link rel="icon" href="/favicon.avif" type="image/avif" />
+
+    <script>
+      // 兼容旧版 hash 路由的书签/外链：/#/blogs -> /MyWebsite2/blogs
+      // / 由 Vite 按部署路径替换，根路径部署时为 /
+      if (window.location.hash.indexOf('#/') === 0) {
+        var base = '/'.replace(/\/$/, '')
+        window.history.replaceState(
+          null,
+          '',
+          base + window.location.hash.slice(1) + window.location.search
+        )
+      }
+    </script>
+    <script type="module" crossorigin src="/static/index-BvXFRoot.js"></script>
+    <link rel="stylesheet" crossorigin href="/static/index-Ctwb3DVh.css">
+  </head>
+  <body>
+    <noscript>
+      <strong>一个好玩的网站 <br />A fun website</strong>
+    </noscript>
+    <div id="app"></div>
+
+    <script>
+      var _hmt = _hmt || []
+      ;(function () {
+        var hm = document.createElement('script')
+        hm.src = 'https://hm.baidu.com/hm.js?e6d175b20e513df75e1fa466b34ef656'
+        var s = document.getElementsByTagName('script')[0]
+        s.parentNode.insertBefore(hm, s)
+      })()
+    </script>
+    <script
+      async
+      src="https://www.googletagmanager.com/gtag/js?id=G-TE5EYP03QP"
+    ></script>
+    <script>
+      window.dataLayer = window.dataLayer || []
+      function gtag() {
+        dataLayer.push(arguments)
+      }
+      gtag('js', new Date())
+      gtag('config', 'G-TE5EYP03QP')
+    </script>
+
+  </body>
+</html>
+

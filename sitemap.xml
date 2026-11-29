@@ -1,0 +1,111 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url>
+    <loc>https://baiyang2292.github.io/home</loc>
+    <lastmod>2026-11-29</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://baiyang2292.github.io/home" />
+    <xhtml:link rel="alternate" hreflang="en-US" href="https://baiyang2292.github.io/home?locale=en-US" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://baiyang2292.github.io/home" />
+  </url>
+  <url>
+    <loc>https://baiyang2292.github.io/blogs</loc>
+    <lastmod>2026-11-29</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://baiyang2292.github.io/blogs" />
+    <xhtml:link rel="alternate" hreflang="en-US" href="https://baiyang2292.github.io/blogs?locale=en-US" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://baiyang2292.github.io/blogs" />
+  </url>
+  <url>
+    <loc>https://baiyang2292.github.io/demo</loc>
+    <lastmod>2026-11-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://baiyang2292.github.io/demo" />
+    <xhtml:link rel="alternate" hreflang="en-US" href="https://baiyang2292.github.io/demo?locale=en-US" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://baiyang2292.github.io/demo" />
+  </url>
+  <url>
+    <loc>https://baiyang2292.github.io/lottie</loc>
+    <lastmod>2026-11-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.4</priority>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://baiyang2292.github.io/lottie" />
+    <xhtml:link rel="alternate" hreflang="en-US" href="https://baiyang2292.github.io/lottie?locale=en-US" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://baiyang2292.github.io/lottie" />
+  </url>
+  <url>
+    <loc>https://baiyang2292.github.io/demoDetails/codeMirror</loc>
+    <lastmod>2026-11-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://baiyang2292.github.io/demoDetails/codeMirror" />
+    <xhtml:link rel="alternate" hreflang="en-US" href="https://baiyang2292.github.io/demoDetails/codeMirror?locale=en-US" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://baiyang2292.github.io/demoDetails/codeMirror" />
+  </url>
+  <url>
+    <loc>https://baiyang2292.github.io/demoDetails/quillEditor</loc>
+    <lastmod>2026-11-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://baiyang2292.github.io/demoDetails/quillEditor" />
+    <xhtml:link rel="alternate" hreflang="en-US" href="https://baiyang2292.github.io/demoDetails/quillEditor?locale=en-US" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://baiyang2292.github.io/demoDetails/quillEditor" />
+  </url>
+  <url>
+    <loc>https://baiyang2292.github.io/demoDetails/packUpText</loc>
+    <lastmod>2026-11-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://baiyang2292.github.io/demoDetails/packUpText" />
+    <xhtml:link rel="alternate" hreflang="en-US" href="https://baiyang2292.github.io/demoDetails/packUpText?locale=en-US" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://baiyang2292.github.io/demoDetails/packUpText" />
+  </url>
+  <url>
+    <loc>https://baiyang2292.github.io/demoDetails/jsPlumb</loc>
+    <lastmod>2026-11-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://baiyang2292.github.io/demoDetails/jsPlumb" />
+    <xhtml:link rel="alternate" hreflang="en-US" href="https://baiyang2292.github.io/demoDetails/jsPlumb?locale=en-US" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://baiyang2292.github.io/demoDetails/jsPlumb" />
+  </url>
+  <url>
+    <loc>https://baiyang2292.github.io/demoDetails/debounce</loc>
+    <lastmod>2026-11-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://baiyang2292.github.io/demoDetails/debounce" />
+    <xhtml:link rel="alternate" hreflang="en-US" href="https://baiyang2292.github.io/demoDetails/debounce?locale=en-US" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://baiyang2292.github.io/demoDetails/debounce" />
+  </url>
+  <url>
+    <loc>https://baiyang2292.github.io/demoDetails/webNavigator</loc>
+    <lastmod>2026-11-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://baiyang2292.github.io/demoDetails/webNavigator" />
+    <xhtml:link rel="alternate" hreflang="en-US" href="https://baiyang2292.github.io/demoDetails/webNavigator?locale=en-US" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://baiyang2292.github.io/demoDetails/webNavigator" />
+  </url>
+  <url>
+    <loc>https://baiyang2292.github.io/demoDetails/audioRecorder</loc>
+    <lastmod>2026-11-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://baiyang2292.github.io/demoDetails/audioRecorder" />
+    <xhtml:link rel="alternate" hreflang="en-US" href="https://baiyang2292.github.io/demoDetails/audioRecorder?locale=en-US" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://baiyang2292.github.io/demoDetails/audioRecorder" />
+  </url>
+  <url>
+    <loc>https://baiyang2292.github.io/demoDetails/photoSphere</loc>
+    <lastmod>2026-11-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://baiyang2292.github.io/demoDetails/photoSphere" />
+    <xhtml:link rel="alternate" hreflang="en-US" href="https://baiyang2292.github.io/demoDetails/photoSphere?locale=en-US" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://baiyang2292.github.io/demoDetails/photoSphere" />
+  </url>
+</urlset>

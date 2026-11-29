@@ -1,0 +1,1 @@
+import{E as e,l as t,n,o as r,v as i}from"./index-BvXFRoot.js";var a={props:{text:{type:Object}}},o={class:`demo-text`};function s(n,a,s,c,l,u){return i(),t(`div`,o,[r(`h3`,null,e(s.text.title),1),r(`p`,null,`场景概述：`+e(s.text.main),1),r(`p`,null,`组件简介：`+e(s.text.intro),1),r(`p`,null,`tips：`+e(s.text.tips),1)])}var c=n(a,[[`render`,s]]);export{c as t};
