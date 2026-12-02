@@ -1,0 +1,1 @@
+import{A as e,a as t,f as n,l as r,x as i}from"./index-UFVjhaXw.js";var a={props:{text:{type:Object}}},o={class:`demo-text`};function s(t,a,s,c,l,u){return i(),n(`div`,o,[r(`h3`,null,e(s.text.title),1),r(`p`,null,`场景概述：`+e(s.text.main),1),r(`p`,null,`组件简介：`+e(s.text.intro),1),r(`p`,null,`tips：`+e(s.text.tips),1)])}var c=t(a,[[`render`,s]]);export{c as t};
