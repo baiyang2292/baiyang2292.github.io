@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://baiyang2292.github.io/home</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://baiyang2292.github.io/home" />
@@ -11,7 +11,7 @@
   </url>
   <url>
     <loc>https://baiyang2292.github.io/blogs</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://baiyang2292.github.io/blogs" />
@@ -20,7 +20,7 @@
   </url>
   <url>
     <loc>https://baiyang2292.github.io/projects</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://baiyang2292.github.io/projects" />
@@ -29,7 +29,7 @@
   </url>
   <url>
     <loc>https://baiyang2292.github.io/projects/tiamo-aviation</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://baiyang2292.github.io/projects/tiamo-aviation" />
@@ -38,7 +38,7 @@
   </url>
   <url>
     <loc>https://baiyang2292.github.io/projects/yangxiaomi</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://baiyang2292.github.io/projects/yangxiaomi" />
@@ -47,7 +47,7 @@
   </url>
   <url>
     <loc>https://baiyang2292.github.io/demo</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://baiyang2292.github.io/demo" />
@@ -56,7 +56,7 @@
   </url>
   <url>
     <loc>https://baiyang2292.github.io/lottie</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.4</priority>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://baiyang2292.github.io/lottie" />
@@ -65,7 +65,7 @@
   </url>
   <url>
     <loc>https://baiyang2292.github.io/demoDetails/codeMirror</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://baiyang2292.github.io/demoDetails/codeMirror" />
@@ -74,7 +74,7 @@
   </url>
   <url>
     <loc>https://baiyang2292.github.io/demoDetails/quillEditor</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://baiyang2292.github.io/demoDetails/quillEditor" />
@@ -83,7 +83,7 @@
   </url>
   <url>
     <loc>https://baiyang2292.github.io/demoDetails/packUpText</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://baiyang2292.github.io/demoDetails/packUpText" />
@@ -92,7 +92,7 @@
   </url>
   <url>
     <loc>https://baiyang2292.github.io/demoDetails/jsPlumb</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://baiyang2292.github.io/demoDetails/jsPlumb" />
@@ -101,7 +101,7 @@
   </url>
   <url>
     <loc>https://baiyang2292.github.io/demoDetails/debounce</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://baiyang2292.github.io/demoDetails/debounce" />
@@ -110,7 +110,7 @@
   </url>
   <url>
     <loc>https://baiyang2292.github.io/demoDetails/webNavigator</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://baiyang2292.github.io/demoDetails/webNavigator" />
@@ -119,7 +119,7 @@
   </url>
   <url>
     <loc>https://baiyang2292.github.io/demoDetails/audioRecorder</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://baiyang2292.github.io/demoDetails/audioRecorder" />
@@ -128,7 +128,7 @@
   </url>
   <url>
     <loc>https://baiyang2292.github.io/demoDetails/photoSphere</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://baiyang2292.github.io/demoDetails/photoSphere" />
